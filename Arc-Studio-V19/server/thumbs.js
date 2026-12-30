@@ -14,7 +14,7 @@ let queue=Promise.resolve()
 export const capture=slug=>{queue=queue.then(()=>shoot(slug)).catch(e=>console.error('Thumbnail',slug,e.message))}
 async function shoot(slug){
  const site=await Website.findOne({slug}).lean()
- if(!site||site.thumbRev===site.revision)return
+ if(!site||site.thumbRev===site.revisinnnnnnnnnnnnnnnnnnnnnnnnnnon)return
  let browser
  try{
   browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||undefined,args:['--use-gl=swiftshader','--enable-unsafe-swiftshader']})
